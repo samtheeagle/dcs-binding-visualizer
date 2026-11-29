@@ -1,5 +1,7 @@
 # DCS Binding Visualizer
 
+THIS PROJECT HAS BEEN REPLACED BY MY DCS BINDING RENDERER WHICH TAKES A DIFFERENT APPROACH TO SOLVING THE SAME PROBLEM AND IT MORE RELIABLE THAN IMAGE SCANNING.
+
 A Python CLI tool that reads DCS World joystick bindings and generates printable SVG reference cards showing which button does what — with labels placed directly on photos of your actual devices.
 
 ## Features
